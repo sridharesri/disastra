@@ -7,7 +7,9 @@
     "dev": "vite dev",
     "build": "vite build",
     "build:dev": "vite build --mode development",
-    "preview": "vite preview",
+    "preview": "node ./scripts/nitro-cli.mjs preview",
+    "preview:vite": "vite preview --host 0.0.0.0 --port 4173",
+    "deploy": "npx nitro deploy --preset vercel",
     "lint": "eslint .",
     "format": "prettier --write ."
   },
@@ -87,6 +89,7 @@
     "prettier": "^3.7.3",
     "typescript": "^5.8.3",
     "typescript-eslint": "^8.56.1",
-    "vite": "^8.2.0"
+    "vite": "^8.2.0",
+    "wrangler": "^4.120.1"
   }
 }
